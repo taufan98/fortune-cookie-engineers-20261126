@@ -9,6 +9,10 @@ Run: python3 main.py
 
 import os
 
+# Sealed gate for this competition: entry must be 1-120 chars, UTF-8,
+# a single line, not only whitespace.
+MAX_CHARS = 120
+
 FORTUNE = (
     "You will spend three hours debugging, "
     "then fix it with one character and pretend it took five minutes."
@@ -41,7 +45,9 @@ def write_entry(line: str) -> str:
 
 def main() -> None:
     line = FORTUNE.strip()
-    assert 1 <= len(line) <= 120, f"entry is {len(line)} chars, must be 1-120"
+    assert 1 <= len(line) <= MAX_CHARS, (
+        f"entry is {len(line)} chars, must be 1-{MAX_CHARS}"
+    )
     assert "\n" not in line, "entry must be a single line"
     out_path = write_entry(line)
     print(f"Wrote {len(line)} chars to {out_path}")
