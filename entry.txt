@@ -1,0 +1,1 @@
+You will spend three hours debugging, then fix it with one character and pretend it took five minutes.
