@@ -1,2 +1,5 @@
 transcripts.tar.gz
 *.tar.gz
+repo-create-retry.sh
+repo-create-retries.log
+HANDOFF-fortune-cookie-engineers.md
